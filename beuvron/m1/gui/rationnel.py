@@ -381,12 +381,12 @@ class Sol22Rationnel:
         return self._sol
 
     @classmethod
-    def sol_unique(cls, sol : Vec2Rationnel) -> Sol22Rationnel:
+    def cree_sol_unique(cls, sol : Vec2Rationnel) -> Sol22Rationnel:
         """ crée une solution unique """
         return cls(True, sol)
 
     @classmethod
-    def pas_de_solution_unique(cls) -> Sol22Rationnel:
+    def cree_pas_de_solution_unique(cls) -> Sol22Rationnel:
         """ crée une solution non unique """
         return cls(False, None)
 
@@ -456,7 +456,7 @@ class Sys22Rationnel:
         print(f"Le système de test est :\n{sys}")
         sol = sys.resoud()
         print(f"La solution calculée est :\n{sol}")
-        sol_attendue = Sol22Rationnel.sol_unique(Vec2Rationnel(Rationnel(4, 5), Rationnel(11, 25)))
+        sol_attendue = Sol22Rationnel.cree_sol_unique(Vec2Rationnel(Rationnel(4, 5), Rationnel(11, 25)))
         print(f"La solution attendue est :\n{sol_attendue}")
         if sol.egal(sol_attendue):
             print("Le test est réussi !")
@@ -467,12 +467,12 @@ class Sys22Rationnel:
         """ résout le système et retourne la solution """
         det = self.mat.determinant()
         if det.est_nul():
-            return Sol22Rationnel.pas_de_solution_unique()
+            return Sol22Rationnel.cree_pas_de_solution_unique()
         x1 = Mat22Rationnel(self.second_membre.x, self.mat.b1, self.second_membre.y, self.mat.b2).determinant()
         x = x1.div(det)
         y1 = Mat22Rationnel(self.mat.a1, self.second_membre.x, self.mat.a2, self.second_membre.y).determinant()
         y = y1.div(det)
-        return Sol22Rationnel.sol_unique(Vec2Rationnel(x, y))
+        return Sol22Rationnel.cree_sol_unique(Vec2Rationnel(x, y))
 
     @classmethod
     def demande_et_resoud(cls) -> None:
