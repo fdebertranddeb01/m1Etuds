@@ -1,0 +1,280 @@
+
+
+\begin{VerbatimOut}{syracuse1.py}
+n = 3
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse1}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse1.py}
+\begin{reponses}
+\bonne{4}
+\mauvaise{7}
+\mauvaise{6}
+\mauvaise{5}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse2.py}
+n = 20
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse2}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse2.py}
+\begin{reponses}
+\bonne{4}
+\mauvaise{5}
+\mauvaise{7}
+\mauvaise{6}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse3.py}
+n = 21
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse3}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse3.py}
+\begin{reponses}
+\bonne{4}
+\mauvaise{5}
+\mauvaise{6}
+\mauvaise{7}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse4.py}
+n = 6
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse4}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse4.py}
+\begin{reponses}
+\bonne{5}
+\mauvaise{6}
+\mauvaise{4}
+\mauvaise{7}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse5.py}
+n = 40
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse5}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse5.py}
+\begin{reponses}
+\bonne{5}
+\mauvaise{4}
+\mauvaise{6}
+\mauvaise{7}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse6.py}
+n = 42
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse6}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse6.py}
+\begin{reponses}
+\bonne{5}
+\mauvaise{7}
+\mauvaise{6}
+\mauvaise{4}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse7.py}
+n = 12
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse7}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse7.py}
+\begin{reponses}
+\bonne{6}
+\mauvaise{4}
+\mauvaise{5}
+\mauvaise{7}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse8.py}
+n = 13
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse8}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse8.py}
+\begin{reponses}
+\bonne{6}
+\mauvaise{7}
+\mauvaise{5}
+\mauvaise{4}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse9.py}
+n = 24
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse9}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse9.py}
+\begin{reponses}
+\bonne{7}
+\mauvaise{6}
+\mauvaise{4}
+\mauvaise{5}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{syracuse10.py}
+n = 26
+res = 0
+while n!=8 and n != 1:
+    if n % 2 == 0:
+        n = n // 2
+    else:
+        n = 3 * n + 1
+    res = res + 1
+print(res)
+\end{VerbatimOut}
+\element{syracuse}{
+\begin{question}{syracuse10}
+\bareme{b=3,m=-1,v=0}
+barème : [b=3,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{syracuse10.py}
+\begin{reponses}
+\bonne{7}
+\mauvaise{6}
+\mauvaise{4}
+\mauvaise{5}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}

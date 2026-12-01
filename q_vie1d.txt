@@ -1,0 +1,660 @@
+
+
+\begin{VerbatimOut}{vie1d1.py}
+res = [1, 1, 0, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d1}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d1.py}
+\begin{reponses}
+\bonne{{[}0, 1, 0, 0, 1{]}}
+\mauvaise{{[}1, 0, 0, 1, 0{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}1, 0, 0, 0, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d2.py}
+res = [0, 1, 0, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d2}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d2.py}
+\begin{reponses}
+\bonne{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{{[}1, 0, 0, 1, 0{]}}
+\mauvaise{{[}1, 1, 0, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d3.py}
+res = [0, 0, 1, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d3}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d3.py}
+\begin{reponses}
+\bonne{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{{[}1, 0, 1, 0, 0{]}}
+\mauvaise{{[}0, 1, 1, 1, 1{]}}
+\mauvaise{{[}1, 0, 0, 1, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d4.py}
+res = [1, 0, 1, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d4}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d4.py}
+\begin{reponses}
+\bonne{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{{[}0, 1, 0, 1, 0{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}1, 0, 1, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d5.py}
+res = [1, 0, 0, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d5}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d5.py}
+\begin{reponses}
+\bonne{{[}1, 0, 0, 1, 0{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d6.py}
+res = [1, 0, 1, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d6}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d6.py}
+\begin{reponses}
+\bonne{{[}0, 1, 1, 1, 1{]}}
+\mauvaise{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d7.py}
+res = [1, 1, 1, 0, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d7}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d7.py}
+\begin{reponses}
+\bonne{{[}1, 0, 1, 0, 0{]}}
+\mauvaise{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{{[}1, 1, 1, 0, 1{]}}
+\mauvaise{{[}1, 0, 0, 0, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d8.py}
+res = [1, 1, 0, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d8}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d8.py}
+\begin{reponses}
+\bonne{{[}1, 1, 1, 0, 1{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{{[}0, 1, 0, 0, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d9.py}
+res = [0, 1, 1, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d9}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d9.py}
+\begin{reponses}
+\bonne{{[}0, 1, 0, 1, 0{]}}
+\mauvaise{{[}1, 1, 1, 0, 1{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d10.py}
+res = [0, 1, 1, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d10}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d10.py}
+\begin{reponses}
+\bonne{{[}1, 1, 1, 1, 0{]}}
+\mauvaise{{[}1, 1, 1, 0, 1{]}}
+\mauvaise{{[}0, 1, 0, 0, 1{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d11.py}
+res = [0, 1, 1, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d11}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d11.py}
+\begin{reponses}
+\bonne{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{{[}1, 1, 0, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d12.py}
+res = [1, 0, 1, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d12}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d12.py}
+\begin{reponses}
+\bonne{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{{[}1, 1, 0, 0, 0{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d13.py}
+res = [0, 0, 0, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d13}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d13.py}
+\begin{reponses}
+\bonne{{[}1, 1, 0, 0, 0{]}}
+\mauvaise{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d14.py}
+res = [1, 1, 0, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d14}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d14.py}
+\begin{reponses}
+\bonne{{[}1, 0, 0, 0, 1{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d15.py}
+res = [0, 0, 0, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d15}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d15.py}
+\begin{reponses}
+\bonne{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{{[}1, 1, 1, 1, 0{]}}
+\mauvaise{{[}1, 1, 0, 1, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d16.py}
+res = [0, 0, 1, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d16}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d16.py}
+\begin{reponses}
+\bonne{{[}0, 1, 0, 0, 1{]}}
+\mauvaise{{[}0, 1, 1, 1, 1{]}}
+\mauvaise{{[}1, 0, 0, 0, 1{]}}
+\mauvaise{{[}1, 1, 0, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d17.py}
+res = [0, 0, 0, 1, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d17}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d17.py}
+\begin{reponses}
+\bonne{{[}1, 0, 1, 0, 0{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d18.py}
+res = [0, 0, 1, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d18}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d18.py}
+\begin{reponses}
+\bonne{{[}1, 1, 1, 0, 1{]}}
+\mauvaise{{[}0, 1, 0, 0, 1{]}}
+\mauvaise{{[}1, 0, 1, 1, 1{]}}
+\mauvaise{{[}0, 0, 1, 1, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d19.py}
+res = [1, 0, 0, 0, 1]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d19}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d19.py}
+\begin{reponses}
+\bonne{{[}0, 1, 0, 1, 0{]}}
+\mauvaise{{[}0, 0, 1, 0, 1{]}}
+\mauvaise{{[}1, 0, 1, 0, 0{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
+
+
+\begin{VerbatimOut}{vie1d20.py}
+res = [1, 0, 0, 1, 0]
+v2 = [0,0,0,0,0]
+for i in range(2) :
+    for j in range(len(res)) :
+        p = j-1
+        if p < 0 :
+            p = len(res)-1
+        s = j+1
+        if s >= len(res) :
+            s = 0
+        v2[j] = (res[p] + res[s]) % 2
+    res,v2 = v2,res
+print(res)
+
+\end{VerbatimOut}
+\element{vie1d}{
+\begin{question}{vie1d20}
+\bareme{b=4,m=-1,v=0}
+barème : [b=4,m=-1,v=0] : Quel est le résultat de l'exécution du programme suivant?
+\inputminted{python}{vie1d20.py}
+\begin{reponses}
+\bonne{{[}1, 1, 1, 1, 0{]}}
+\mauvaise{{[}0, 0, 0, 1, 1{]}}
+\mauvaise{{[}1, 0, 0, 1, 0{]}}
+\mauvaise{{[}0, 1, 1, 0, 0{]}}
+\mauvaise{ne finis jamais}
+\mauvaise{se termine avec une erreur}
+\end{reponses}
+\end{question}
+}
