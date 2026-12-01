@@ -42,6 +42,14 @@ class CalcRat(qtw.QFrame):
         self.setMinimumSize(400, 300)
 
         self._editRationnel = qtw.QLineEdit()
+        # on veut qu'il "se passe quelque chose" à chaque fois que le texte change
+        # en plus de l'évènement "clicked" sur un bouton, il existe de nombreux autres évènements en QT,
+        # qui sont des signaux, et on peut se "connecter" à ces signaux pour exécuter une action
+        # ici, on se connecte au signal textChanged de la zone de saisie du rationnel
+        # pour pouvoir tester à chaque modification si le rationnel est valide ou non,
+        # et activer ou désactiver le bouton d'empilement en conséquence
+        # note : on pourrait aussi connecter à update_view, qui est sensée régénérer toute la vue
+        # cela fonctionnerait aussi, mais ce serait moins efficace, car update_view fait beaucoup d'autres choses
         self._editRationnel.textChanged.connect(self.testRatValide)
         self._bPush = qtw.QPushButton("Empiler")
         # il faut associer au bouton la fonction qui sera automatiquement appelée
